@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b18">
+  <meta name="description" content="NØX: encontrá tu próxima noche en Asunción. Directorio de discotecas, pubs y bares.">
+  <title>NØX — La noche te conecta</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="NØX inicio"><span class="brand-mark">NØ</span><span>X</span><small>LA NOCHE TE CONECTA.</small></a>
+    <a class="top-link" href="#locales">Explorar locales <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="live-dot"></span> ASUNCIÓN · PARAGUAY</div>
+      <h1>Tu próxima noche<br><span>empieza acá.</span></h1>
+      <p>Encontrá discotecas, pubs y lugares para salir. Buscá por nombre o filtrá por ambiente.</p>
+      <a class="hero-cta" href="#locales">Explorar directorio <span>↓</span></a>
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+    </section>
+
+    <section class="directory" id="locales">
+      <div class="section-heading">
+        <div><p class="eyebrow">EL DIRECTORIO</p><h2>Encontrá tu lugar.</h2></div>
+        <span class="result-count" id="result-count">0 locales</span>
+      </div>
+      <label class="searchbox"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Buscar por nombre, zona o música..." autocomplete="off"><kbd>/</kbd></label>
+      <div class="filters" id="filters" aria-label="Filtrar por tipo">
+        <button class="filter active" data-category="Todos">Todos</button>
+        <button class="filter" data-category="Discoteca">Discotecas</button>
+        <button class="filter" data-category="Pub">Pubs</button>
+        <button class="filter" data-category="Bar musical">Bares musicales</button>
+        <button class="filter" data-category="Disco pub">Disco pubs</button>
+      </div>
+      <div class="notice"><span>✦</span> Directorio inicial de ejemplo. Confirmá los datos del local antes de salir.</div>
+      <div class="venue-grid" id="venue-grid"></div>
+      <div class="empty hidden" id="empty"><span>⌕</span><h3>No encontramos ese lugar.</h3><p>Probá otro nombre o quitá algún filtro.</p><button id="clear">Limpiar búsqueda</button></div>
+    </section>
+
+    <section class="qr-section">
+      <div class="qr-icon">▦</div><div><p class="eyebrow">NØX EN TU LOCAL</p><h2>Una noche. Un QR.</h2><p>En la siguiente etapa, cada discoteca tendrá su propio QR para abrir su ficha directamente.</p></div>
+    </section>
+  </main>
+  <footer><a class="footer-brand" href="./">NØX<span>®</span></a><span>La noche te conecta.</span><span>Asunción, Paraguay</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
